@@ -1,63 +1,46 @@
-# Bhavishya Singla — Codju Internship Case Study
+# Codju Internship Case Study
 
-An evidence-based personal internship case-study web application documenting Bhavishya Singla's ~9-month journey at **Codju Technologies**.
+**What I built in nine months at Codju Technologies, with proof.** I joined as a marketing intern and ended up building websites, dashboards and automations too. This site shows that journey step by step.
 
-This is not a generic resume or company website. It is an interactive, factual impact record tracing how Bhavishya joined as **Marketing Intern – Growth & Brand** and expanded into web development, SEO, behavioral analytics, marketing technology, automation, and AI-assisted engineering.
+**[Read the case study](https://bhavishyasingla1.github.io/Intership/)**
 
----
+![Home page of the internship case study](docs/screenshots/home.jpg)
 
-## 🛠 Tech Stack
-- **Framework:** React 19 + TypeScript
-- **Bundler & Dev Server:** Vite (`base: './'` for universal GitHub Pages hosting)
-- **Styling:** Vanilla CSS design tokens based on Codju's brand colors (`#6416b8` Primary Violet & `#58cc02` Accent Green)
-- **Icons:** Lucide React & custom optimized SVGs
-- **Deployment:** GitHub Pages via GitHub Actions workflow (`.github/workflows/deploy.yml`)
+## What you will find
 
----
+| Area | Examples |
+|---|---|
+| Growth and brand | LinkedIn, YouTube and Google Business work |
+| Websites | codju.com, teachboost.in and camp landing pages |
+| Internal tools | WhatsApp broadcast hub, content calendar |
+| SEO and analytics | Search Console, Google Analytics, Microsoft Clarity |
+| AI and automation | Website chatbot, Instagram auto-replies |
 
-## 🚀 Local Development
+Every number on the site is marked as a change, a snapshot or an activity count, with a screenshot next to it. Phone numbers and other people's names in screenshots are blurred.
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org/) 20 or newer.
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/bhavishyasingla1/Intership.git
+cd Intership
 npm install
-
-# 2. Start development server
 npm run dev
-
-# 3. Build for production (TypeScript check + Vite bundle)
-npm run build
-
-# 4. Preview production build locally
-npm run preview
 ```
 
----
+`npm run build` makes the final site in `dist/`. Every push to `main` goes live through GitHub Actions.
 
-## 🌐 Deploying to GitHub Pages
+## Where things are
 
-1. **Initialize Git & Push to GitHub:**
-   ```bash
-   git init
-   git add .
-   git commit -m "feat: initial commit of internship case study web app"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   git push -u origin main
-   ```
+| Path | What it holds |
+|---|---|
+| `src/components/` | One file per section of the page |
+| `src/data/` | The numbers, timeline and project text |
+| `public/evidence/` | Screenshots used as proof |
 
-2. **Enable GitHub Pages:**
-   - Go to your repository on GitHub → **Settings** → **Pages**.
-   - Under **Build and deployment** > **Source**, choose **GitHub Actions**.
-   - The included workflow in `.github/workflows/deploy.yml` will automatically build and publish your site!
+Built with React 19, TypeScript, Vite and plain CSS.
 
 ---
 
-## 📊 Core Architecture & Pillars
-1. **Growth & Brand:** Multi-channel distribution (LinkedIn 1.6K+, YouTube 1.35K+, Google Business 36 interactions).
-2. **Web & Landing Pages:** Main `codju.com` revamp, `teachboost.in`, and campaign landing pages (Codju Summer Camp, AI Creator Camp).
-3. **Marketing Technology & Systems:** WhatsApp Operations Hub on Cloudflare Workers (`whatsapp-dashboard.codju-tech25.workers.dev`) connected to Meta WhatsApp Cloud API.
-4. **Content Operations Platform:** Editorial calendar and campaign tracker on Cloudflare Workers (`codju-content.bhavishyasingla2005.workers.dev`).
-5. **SEO & Organic Discovery:** Google Search Console query audit diagnosing branded search reliance, leading to topic-focused content clustering and internal linking.
-6. **Analytics Layer:** Microsoft Clarity (`yi2ur6p2il`) heatmaps & GA4 behavioral tracking.
-7. **AI & Automation:** CUDO website chatbot, Instagram auto-DM trigger workflow, and AI-assisted prototyping.
-8. **Empirical Evidence Grid:** Strict labeling of all figures (Documented Change, Current Snapshot, Activity Metric) with zero metric inflation.
+Made by [Bhavishya Singla](https://bhavishyasingla.com). I build things with AI and show you how. [GitHub](https://github.com/bhavishyasingla1) · [LinkedIn](https://www.linkedin.com/in/bhavishyasingla1/)

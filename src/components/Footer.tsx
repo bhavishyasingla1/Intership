@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
     { label: 'X / Twitter', href: 'https://x.com/Bhavishyas_1' },
     { label: 'Instagram', href: 'https://www.instagram.com/bhavishyasingla1/' },
     { label: 'YouTube', href: 'https://www.youtube.com/@bhavishyasingla1' },
-    { label: 'say@hibhavishya.in', href: 'mailto:say@hibhavishya.in' }
+    { label: 'bhavishyasingla.com', href: 'https://bhavishyasingla.com' }
   ];
 
   return (

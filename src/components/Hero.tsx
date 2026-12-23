@@ -134,10 +134,10 @@ export const Hero: React.FC = () => {
               </a>
               <span>•</span>
               <a
-                href="mailto:say@hibhavishya.in"
+                href="https://bhavishyasingla.com"
                 style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}
               >
-                say@hibhavishya.in
+                bhavishyasingla.com
               </a>
             </div>
           </div>

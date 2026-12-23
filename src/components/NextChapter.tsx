@@ -155,7 +155,7 @@ export const NextChapter: React.FC = () => {
                 <ArrowUpRight size={13} />
               </a>
               <a
-                href="mailto:bhavishyasingla2005@gmail.com"
+                href="https://www.linkedin.com/in/bhavishyasingla1/"
                 className="btn btn-sm btn-primary"
               >
                 <span>Email</span>
